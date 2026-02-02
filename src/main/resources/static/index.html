@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="app">
+    <header>
+        <h1>Task Tracker</h1>
+        <p>Plan, prioritize, and ship. Update statuses in real time.</p>
+    </header>
+
+    <section class="panel">
+        <h2>Create a task</h2>
+        <form id="task-form">
+            <label>
+                Title
+                <input type="text" id="title" placeholder="e.g. Launch marketing site" required maxlength="100" />
+            </label>
+            <label>
+                Description
+                <textarea id="description" placeholder="Add a short description" maxlength="500"></textarea>
+            </label>
+            <button type="submit">Add task</button>
+        </form>
+        <div class="message" id="message"></div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-header">
+            <h2>Current tasks</h2>
+            <button id="refresh">Refresh</button>
+        </div>
+        <div id="task-list" class="task-list"></div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
